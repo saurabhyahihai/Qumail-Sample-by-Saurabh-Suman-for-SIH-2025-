@@ -285,4 +285,4 @@ This demo illustrates:
 
 ---
 
-*QuMail Demo - Showcasing the future of quantum-secure communications*
+*Prepared by Saurabh Suman*
