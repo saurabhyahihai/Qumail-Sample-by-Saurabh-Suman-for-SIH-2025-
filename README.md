@@ -1,6 +1,6 @@
 # QuMail Demo System
 
-A quantum-secure email demonstration system implementing ETSI GS QKD 014 standards.
+A quantum-secure email demonstration system implementing ETSI GS QKD 014 standards. A video demonstration of the project can be found [here](https://youtu.be/yMoe6vIEadM).
 
 ## 🌟 Features
 
